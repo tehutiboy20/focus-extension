@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "Focus",
+    "version": "1.0",
+    "description": "A Chrome extension to help users stay focused while browsing",
+    
+    "content_scripts": [
+        {
+            "matches": ["https://www.youtube.com/*"],
+            "js": ["main.js"]
+        }
+    ],
+
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "Images/lofi-girl16.png",
+            "48": "Images/lofi-girl48.png",
+            "128": "Images/lofi-girl128.png"
+        }
+    },
+
+    "icons": {
+        "16": "Images/lofi-girl16.png",
+        "48": "Images/lofi-girl48.png",
+        "128": "Images/lofi-girl128.png"
+    }
+}
